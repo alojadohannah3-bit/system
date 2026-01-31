@@ -1,0 +1,20 @@
+
+
+.product-form input, select, button {
+    width:100%;
+    padding:8px;
+    margin:6px 0;
+}
+
+table {
+    width:100%;
+    border-collapse:collapse;
+}
+
+th, td {
+    border:1px solid #ddd;
+    padding:10px;
+}
+
+.edit { color:blue; }
+.delete { color:red; }

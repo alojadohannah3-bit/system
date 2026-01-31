@@ -1,0 +1,471 @@
+/* styles.css - Unified for Home & Product Pages 
+*/ 
+:root {
+    --sidebar-width: 250px;
+    --border-color: #00A79D;
+    --active-color: #2196F3;
+}
+
+* { 
+    box-sizing: border-box; /* Critical for proper layout alignment */ 
+    margin: 0; 
+    padding: 0; 
+} 
+ 
+body { 
+    font-family: Trebuchet MS, sans-serif; 
+    background-color: #ace5f6; 
+    min-height: 150vh; /* Full viewport height */ 
+    display: flex; 
+    justify-content: center; 
+    align-items: flex-start; /* Prevent container from being stuck in middle */ 
+    padding: 30px 0; /* Vertical padding for small screens */ 
+} 
+ 
+/* ------------------------------ 
+   Shared Container Styles (Home + Product ) ------------------------------ */ 
+/* For Home Page */ 
+.container { 
+    display: flex; 
+    width: 95%; 
+    max-width: 1400px; 
+    background-color: #4a89ac; 
+    border-radius: 10px; 
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1); 
+    overflow: hidden; 
+    min-height: 90vh; 
+  
+} 
+ 
+/* For Product Page */ 
+.dashboard-container { 
+    display: flex; 
+    width: 95%; 
+    max-width: 1400px; 
+    background-color: #fff; 
+    border-radius: 10px; 
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1); 
+    overflow: hidden; 
+    min-height: 90vh; 
+}
+ 
+/* ------------------------------ 
+   Sidebar (Same for All Pages) ------------------------------ */ 
+.sidebar { 
+    width: 250px; 
+    background-color: #daeaf7; /* UPDATED COLOR */ 
+    color: white; 
+    padding: 20px; 
+    display: flex; 
+    flex-direction: column; 
+    flex-shrink: 0; 
+}
+ 
+.logo-container { 
+    margin-bottom: 20px; 
+    text-align: center; 
+} 
+ 
+.logo { 
+    width: 70px; 
+    height: 70px; 
+    border-radius: 50%; 
+    object-fit: cover; 
+    border: 2px solid #fff; /* Make logo pop */ 
+} 
+ 
+.navigation ul { 
+    list-style: none; 
+    padding: 0; 
+    margin-bottom: auto; /* Push logout to bottom */ 
+} 
+ 
+.navigation li a { 
+    display: block; 
+    padding: 10px; 
+    text-decoration: none; 
+    color: #fff; 
+    border-radius: 5px; 
+    margin-bottom: 5px; 
+    transition: background-color 0.3s; 
+} 
+ 
+/* FIX: Typo in color code (#53s → #555) */ 
+.navigation li a:hover, 
+.navigation li a.active { 
+    background-color: #555; 
+} 
+ 
+.logout-button { 
+    
+    margin-top: auto; 
+    background-color: #d32f2f; 
+    color: white; 
+    border: none; 
+    padding: 10px 15px; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    transition: background-color 0.3s; 
+	
+} 
+ 
+.logout-button:hover { 
+    background-color: #b71c1c; 
+} 
+
+/* DASHBOARD CONTAINER */
+.dashboard-container {
+   display: flex;   
+    width: 95%; 
+    max-width:1400px; 
+    background-color: #4a89ac; 
+    border-radius: 10px; 
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1); 
+    overflow: hidden; 
+    height: 650px; 
+
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: var(--sidebar-width);
+    background-color: #daeaf7; /* UPDATED COLOR */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px 0;
+
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.nav-item {
+    display: block;
+    padding: 15px 20px;
+    margin: 5px 15px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.2s;
+}
+
+.nav-item:hover,
+.nav-item.active {
+    background-color: #fff;
+    color: #333;
+    font-weight: bold;
+}
+
+.nav-item .icon {
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+/* LOGO */
+.sidebar-logo {
+    text-align: center;
+    padding: 20px;
+}
+
+.sidebar-logo-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* LOGOUT */
+.logout-button {
+    margin: 20px;
+    padding: 10px;
+    text-align: center;
+    background-color: #F08080;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.logout-button:hover {
+    background-color: #c82333;
+}
+
+ 
+/* ------------------------------ 
+   Main Content (Shared Base) ------------------------------ */ 
+.main-content { 
+    flex: 1; 
+    padding: 20px; 
+} 
+ 
+/* ------------------------------ 
+   Home Page Specific Styles ------------------------------ */ 
+.header { 
+    display: flex; 
+    justify-content: flex-end; 
+    padding: 10px; 
+    margin-bottom: 20px; 
+} 
+ 
+.profile-icon { 
+    font-size: 50px; 
+    cursor: pointer; 
+    color: #333; 
+} 
+ 
+.welcome-section { 
+    padding: 20px; 
+    text-align: center; 
+    margin-bottom: 30px; 
+} 
+ 
+.welcome-section h1 { 
+    color: #333; 
+    font-size: 28px; 
+} 
+ 
+.about-us-section { 
+    padding: 20px; 
+    background-color: #f9f9f9; 
+    border-radius: 5px; 
+} 
+ 
+.about-us-section h2 { 
+    color: #333; 
+    margin-bottom: 10px; 
+} 
+ 
+.about-us-section p { 
+    color: #666; 
+    line-height: 1.6; 
+} 
+ 
+/* ------------------------------ 
+   Product Page Specific Styles (GUARANTEEDSIDE-BY-SIDE LAYOUT) ------------------------------ */ 
+/* Wrapper to enforce side-by-side alignment */ 
+.product-page-content { 
+    display: flex; 
+    gap: 20px; /* Space between form and list */ 
+    flex-wrap: wrap; /* Responsive: Stack on screens < 700px */ 
+    width: 100%; /* Ensure wrapper takes full main content width */ 
+	height: 100%; 
+  
+} 
+ 
+/* Product Form (LEFT - 30% width, fixed minimum) */ 
+.product-form { 
+    width: 30%; 
+    min-width: 280px; /* Prevent from getting too narrow */ 
+    padding: 20px; 
+    background-color: #0c8abc; 
+    border-radius: 5px; 
+    flex-shrink: 0; /* FIX: Prevent form from shrinking */ 
+  
+} 
+ 
+.product-form h2 { 
+    margin-top: 0; 
+    margin-bottom: 20px; 
+    color: #000000; 
+    border-bottom: 1px solid #ddd; 
+    padding-bottom: 10px; 
+} 
+ 
+.form-group { 
+    margin-bottom: 15px; 
+} 
+ 
+.form-group label { 
+    display: block; 
+    margin-bottom: 5px; 
+    color: #000000; 
+    font-weight: 500; 
+} 
+ 
+.form-group input[type="text"], 
+.form-group input[type="number"], 
+.form-group input[type="date"], 
+.form-group select { 
+    width: 100%; 
+    padding: 8px; 
+    border: 1px solid #ddd; 
+    border-radius: 4px; 
+  
+ box-sizing: border-box; 
+    font-size: 14px; 
+} 
+ 
+.form-group input:focus, 
+.form-group select:focus { 
+    outline: none; 
+    border-color: #007bff; 
+} 
+ 
+.form-actions button { 
+    background-color: #4CAF50; 
+    color: white; 
+    border: none; 
+    padding: 10px 15px; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    transition: background-color 0.3s; 
+    margin-right: 10px; 
+    margin-bottom: 10px; /* Stack buttons on small screens */ 
+} 
+ 
+.form-actions button:hover { 
+    background-color: #367c39; 
+} 
+ 
+/* Product List + Search (RIGHT - 70% width, fixed minimum) */ 
+.product-list { 
+    width: calc(70% - 20px); /* Account for gap between form and list */ 
+    min-width: 400px; /* Prevent from getting too narrow */ 
+    padding: 20px; 
+    background-color: #0c8abc; 
+    border-radius: 5px; 
+    flex-grow: 1; /* FIX: Make list take remaining space */ 
+} 
+ 
+/* ------------------------------ 
+   NEW: Search + Save Container & Save Button 
+Styles ------------------------------ */ 
+.search-save-container { 
+    display: flex; 
+    gap: 15px; 
+    align-items: center; 
+    margin-bottom: 20px; 
+    flex-wrap: wrap; /* Stack search bar and save button on small screens */ 
+} 
+ 
+.search-bar { 
+    display: flex; 
+    gap: 0; /* No gap between input and button */ 
+    width: 100%; /* Ensure search bar takes full available width in container */ 
+    max-width: 600px; /* Prevent search bar from getting too wide on large screens */ 
+} 
+ 
+.search-bar input[type="text"] { 
+    flex: 1; 
+    padding: 8px; 
+    border: 1px solid #ddd; 
+    border-right: none; /* Merge with search button */ 
+    border-radius: 4px 0 0 4px; 
+    font-size: 14px; 
+    box-sizing: border-box; 
+} 
+ 
+.search-bar input:focus { 
+    outline: none; 
+    border-color: #007bff; 
+} 
+ 
+.search-bar button { 
+    background-color: #007bff; 
+    color: white; 
+    border: none; 
+    padding: 8px 15px; 
+    border-radius: 0 4px 4px 0; 
+    cursor: pointer; 
+    transition: background-color 0.3s; 
+    font-size: 14px; 
+} 
+ 
+.search-bar button:hover { 
+    background-color: #0056b3; 
+} 
+ 
+/* Save All Products Button */ 
+.save-all-button { 
+    background-color: #f39c12; /* Orange accent - stands out without clashing */ 
+    color: white; 
+    border: none; 
+    padding: 8px 18px; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    transition: all 0.3s ease; /* Smooth hover effect */ 
+    font-size: 14px; 
+    font-weight: 600; 
+    text-transform: uppercase; 
+    letter-spacing: 0.5px; 
+} 
+ 
+.save-all-button:hover { 
+    background-color: #e67e22; /* Darker orange on hover */ 
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15); /* Subtle shadow for depth */ 
+} 
+ 
+.save-all-button:active { 
+    transform: scale(0.98); /* Small press effect */ 
+} 
+ 
+/* Responsive Adjustment: Stack on small screens */ 
+@media (max-width: 500px) { 
+    .search-save-container { 
+        flex-direction: column; 
+        align-items: stretch; 
+    } 
+ 
+    .search-bar { 
+        max-width: 100%; 
+    } 
+} 
+ 
+#productTable { 
+    width: 100%; 
+    border-collapse: collapse; 
+    margin-top: 20px; 
+    background-color: #fff; 
+    table-layout: fixed; /* FIX: Prevent table from overflowing list */ 
+    word-wrap: break-word; /* Wrap long text in table cells */ 
+} 
+ 
+#productTable th, 
+#productTable td { 
+    border: 1px solid #ddd; 
+    padding: 8px; 
+    text-align: left; 
+} 
+ 
+#productTable th { 
+    background-color: #f0f0f0; 
+    color: #333; 
+    font-weight: 600; 
+} 
+ 
+/* Search Highlight Style */ 
+#productTable tbody tr.highlight { 
+    background-color: #fff3cd; /* Soft yellow (easy on eyes) */ 
+    font-weight: 500; 
+} 
+ 
+/* General Button Style */ 
+button { 
+    font-size: 14px; 
+} 
+ 
+/* ------------------------------ 
+   NEW: Toast Notification Style (matches JavaScript feedback) ------------------------------ */ 
+/* For the non-intrusive save confirmation messages */ 
+.toast { 
+    position: fixed; 
+    bottom: 20px; 
+    right: 20px; 
+    background-color: #2ecc71; /* Green for success */ 
+    color: white; 
+    padding: 12px 22px; 
+    border-radius: 6px; 
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.2); 
+    z-index: 1000; 
+    opacity: 0; 
+    transition: opacity 0.3s ease, transform 0.3s ease; 
+    transform: translateY(10px); 
+} 
+ 
+.toast.show { 
+    opacity: 1; 
+    transform: translateY(0); 
+} 
+ 
+ 
